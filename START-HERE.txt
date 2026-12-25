@@ -1,0 +1,28 @@
+FESTIVEORB v0.1.0 - START HERE
+===============================================
+Creator: John Christensen (@Tikishark777)
+
+THIS IS A PROTOTYPE. KEEP YOUR WORKING SKYORB/TIDELANTERN/ASTROORB INSTALLED.
+
+1. Create a NEW GitHub repository named FestiveOrb under @Tikishark777.
+   Do not initialize it with a default README.
+2. Extract this ZIP and upload ALL files and folders to that repository.
+   Upload the folders themselves (src, web-installer, scripts, .github).
+3. Commit the files.
+4. Watch the GitHub Actions workflow. The first green build is the firmware
+   compilation check. Fix any compiler errors before installing anything.
+5. In Settings > Pages choose 'GitHub Actions' as the source if required.
+6. The intended public installer will be:
+   https://tikishark777.github.io/FestiveOrb/
+7. Flash only a spare/repurposable ESP32 after the build passes. This board
+   uses the original pinout shown in README.md and on the website.
+8. On your phone join 'FestiveOrb-Setup' with password 'Festive2026!' and open
+   http://192.168.4.1/ then choose your 2.4 GHz Wi-Fi and location.
+
+Feature list: Automatic/manual holiday themes; Christmas, Halloween,
+Easter, Valentine's Day, Boxing Day, St. Stephen's Day, Whit Monday and
+additional regional dates; four rotating right-screen modes; 3 custom days;
+local-date countdown; timezone-aware left clock.
+
+This initial release has not been compiled in PlatformIO or tested on the
+physical screens by the author. Do not call it stable until verified.
